@@ -3402,6 +3402,206 @@
       "audio_answer": "audio/9a006bd98053df4f03f3.mp3"
     },
     {
+      "id": "class-20261123-01",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "我剛剛去洗澡，所以晚了一點。",
+      "question_en": "",
+      "answer_en": "I just took a shower, so I was a little late.",
+      "answer_zh": "我剛剛去洗澡，所以晚了一點。",
+      "original": "I just took a shower and delay some time.",
+      "timecode": "00:14–00:17",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "用 took a shower 描述剛完成的事，再用 so I was a little late 說明結果。",
+        "pattern": "主詞 + 過去式, so + 主詞 + was / were + 形容詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/931073c01c1185c8307c.mp3"
+    },
+    {
+      "id": "class-20261123-02",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "他只要聽到一個音，就能立刻告訴你那是什麼音。",
+      "question_en": "",
+      "answer_en": "He can hear a note and immediately tell you what it is.",
+      "answer_zh": "他只要聽到一個音，就能立刻告訴你那是什麼音。",
+      "original": "He can listen a sound or a melody, and he can directly speak the note what it is.",
+      "timecode": "10:44–10:53",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "hear 可以直接接聽到的聲音；listen 表示主動聆聽時通常接 to。tell you what it is 可以自然表達告訴你是哪個音。",
+        "pattern": "hear + 聲音；tell + 人 + what + 主詞 + 動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/af83b6f477f3589461f4.mp3"
+    },
+    {
+      "id": "class-20261123-03",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "他是在哪裡認識太太的？",
+      "question_en": "",
+      "answer_en": "Where did he meet his wife?",
+      "answer_zh": "他是在哪裡認識太太的？",
+      "original": "Where he met his wife?",
+      "timecode": "12:43–12:46",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "直接問過去發生的事，用 did 放在主詞前，後面把 met 換成原形 meet。",
+        "pattern": "Where + did + 主詞 + 動詞原形？"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/05fa2b5b02ea08289068.mp3"
+    },
+    {
+      "id": "class-20261123-04",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "有時候我買完東西會有罪惡感。",
+      "question_en": "",
+      "answer_en": "Sometimes I feel guilty after buying things.",
+      "answer_zh": "有時候我買完東西會有罪惡感。",
+      "original": "Because sometimes I feel when I bought something and I feel guilty.",
+      "timecode": "19:53–19:58",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "guilty 是形容詞，直接接在 feel 後。after buying things 把購物後的感受說清楚，也適合描述習慣。",
+        "pattern": "feel + 形容詞 + after + V-ing"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/1cce5ffde7ec21916be4.mp3"
+    },
+    {
+      "id": "class-20261123-05",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "我躺在床上的時候會滑手機。",
+      "question_en": "",
+      "answer_en": "When I'm lying in bed, I scroll on my phone.",
+      "answer_zh": "我躺在床上的時候會滑手機。",
+      "original": "When I laid my bed, and then I just scrolling my iPhone.",
+      "timecode": "20:15–20:24",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "躺在床上說 lie in bed，進行式是 lying。滑手機可說 scroll on my phone。",
+        "pattern": "When + 主詞 + be + V-ing, 主詞 + 現在式"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/737202f33eb9746bd1c0.mp3"
+    },
+    {
+      "id": "class-20261123-06",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "我很少在台北訂旅館。",
+      "question_en": "",
+      "answer_en": "I rarely book hotels in Taipei.",
+      "answer_zh": "我很少在台北訂旅館。",
+      "original": "Because I really, really rare to book a hotel in Taipei.",
+      "timecode": "32:10–32:15",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "rare 是形容詞，修飾 book 這個動作要用副詞 rarely。單獨表達完整想法時可以直接從 I 開始。",
+        "pattern": "主詞 + rarely + 一般動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/51844a830d559c1a2598.mp3"
+    },
+    {
+      "id": "class-20261123-07",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "謝謝你提醒我那件事。",
+      "question_en": "",
+      "answer_en": "Thanks for reminding me about that.",
+      "answer_zh": "謝謝你提醒我那件事。",
+      "original": "Thank you for reminding me this.",
+      "timecode": "35:39–35:42",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "提醒某人某件事可說 remind someone about/of something。提醒人去做則用 remind someone to do。",
+        "pattern": "remind + 人 + about / of + 事情"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/98b26791a6d72878cfc2.mp3"
+    },
+    {
+      "id": "class-20261123-08",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "我很喜歡學習新事物、培養新技能。",
+      "question_en": "",
+      "answer_en": "I'm really into learning new things and developing new skills.",
+      "answer_zh": "我很喜歡學習新事物、培養新技能。",
+      "original": "Because I really really into learning new new things or new skills.",
+      "timecode": "42:36–42:42",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "be into 表示很感興趣，所以需要 I’m。learning 和 developing 用平行形式，分別搭配 things 和 skills。",
+        "pattern": "be into + 名詞或 V-ing"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/c96226598e12ff30f520.mp3"
+    },
+    {
+      "id": "class-20261123-09",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "不過我覺得自己仍在進步。",
+      "question_en": "",
+      "answer_en": "But I think I'm still making progress.",
+      "answer_zh": "不過我覺得自己仍在進步。",
+      "original": "But I think I still on the way.",
+      "timecode": "43:30–43:33",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "這裡在談學習上的進步，make progress 能直接表達意思。progress 是不可數名詞。",
+        "pattern": "主詞 + be + making progress"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/c4bea49ab4caffb9cee1.mp3"
+    },
+    {
+      "id": "class-20261123-10",
+      "type": "class",
+      "date": "2026-11-23",
+      "category": "生活平衡、消費習慣與持續學習",
+      "prompt_zh": "我現在能舉起比以前更重的重量。",
+      "question_en": "",
+      "answer_en": "I can lift heavier weights than I used to.",
+      "answer_zh": "我現在能舉起比以前更重的重量。",
+      "original": "I can lift more heavy weights than used to it.",
+      "timecode": "47:08–47:13",
+      "source": "20261123/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "heavy 的比較級是 heavier。than I used to 省略了前面已說過的 lift，表達和以前比較。",
+        "pattern": "can + 動詞 + 比較級 + 名詞 + than + 主詞 + used to"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/ddb4974649946777071b.mp3"
+    },
+    {
       "id": "scenario-class-clarify",
       "type": "scenario",
       "date": "",
@@ -3782,6 +3982,6 @@
       "audio_answer": "audio/28e1b584397f97d9fef4.mp3"
     }
   ],
-  "revision": "1e6e45883278",
-  "updated_at": "2026-11-16T14:17:20+00:00"
+  "revision": "67bc2e154079",
+  "updated_at": "2026-11-23T14:14:43+00:00"
 }

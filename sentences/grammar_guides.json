@@ -695,5 +695,47 @@
       "pattern": "might + make + 受詞 + 比較級",
       "explanation": "worse 本身就是比較級，make things worse 表示使情況惡化。right? 可用來確認對方是否同意。"
     }
+  ],
+  "20261123": [
+    {
+      "pattern": "主詞 + 過去式, so + 主詞 + was / were + 形容詞",
+      "explanation": "用 took a shower 描述剛完成的事，再用 so I was a little late 說明結果。"
+    },
+    {
+      "pattern": "hear + 聲音；tell + 人 + what + 主詞 + 動詞",
+      "explanation": "hear 可以直接接聽到的聲音；listen 表示主動聆聽時通常接 to。tell you what it is 可以自然表達告訴你是哪個音。"
+    },
+    {
+      "pattern": "Where + did + 主詞 + 動詞原形？",
+      "explanation": "直接問過去發生的事，用 did 放在主詞前，後面把 met 換成原形 meet。"
+    },
+    {
+      "pattern": "feel + 形容詞 + after + V-ing",
+      "explanation": "guilty 是形容詞，直接接在 feel 後。after buying things 把購物後的感受說清楚，也適合描述習慣。"
+    },
+    {
+      "pattern": "When + 主詞 + be + V-ing, 主詞 + 現在式",
+      "explanation": "躺在床上說 lie in bed，進行式是 lying。滑手機可說 scroll on my phone。"
+    },
+    {
+      "pattern": "主詞 + rarely + 一般動詞",
+      "explanation": "rare 是形容詞，修飾 book 這個動作要用副詞 rarely。單獨表達完整想法時可以直接從 I 開始。"
+    },
+    {
+      "pattern": "remind + 人 + about / of + 事情",
+      "explanation": "提醒某人某件事可說 remind someone about/of something。提醒人去做則用 remind someone to do。"
+    },
+    {
+      "pattern": "be into + 名詞或 V-ing",
+      "explanation": "be into 表示很感興趣，所以需要 I’m。learning 和 developing 用平行形式，分別搭配 things 和 skills。"
+    },
+    {
+      "pattern": "主詞 + be + making progress",
+      "explanation": "這裡在談學習上的進步，make progress 能直接表達意思。progress 是不可數名詞。"
+    },
+    {
+      "pattern": "can + 動詞 + 比較級 + 名詞 + than + 主詞 + used to",
+      "explanation": "heavy 的比較級是 heavier。than I used to 省略了前面已說過的 lift，表達和以前比較。"
+    }
   ]
 }
