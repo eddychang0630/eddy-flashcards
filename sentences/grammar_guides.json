@@ -737,5 +737,47 @@
       "pattern": "can + 動詞 + 比較級 + 名詞 + than + 主詞 + used to",
       "explanation": "heavy 的比較級是 heavier。than I used to 省略了前面已說過的 lift，表達和以前比較。"
     }
+  ],
+  "20261130": [
+    {
+      "pattern": "I haven't been + V-ing + lately",
+      "explanation": "描述最近一段時間反覆發生的情況，可以用 haven't been sleeping well。sleep quality 可作名詞使用，例如 My sleep quality has been poor lately。"
+    },
+    {
+      "pattern": "went to + 人的所有格 + 活動",
+      "explanation": "出席一場活動可用 went to。a close friend's proposal 把「一位好朋友的求婚」和出席的動作說清楚。"
+    },
+    {
+      "pattern": "have + 食物 + for dinner",
+      "explanation": "說晚餐吃什麼用 for dinner。beef noodles 通常用複數。如果要指出是一碗湯麵，也可以說 a bowl of beef noodle soup。"
+    },
+    {
+      "pattern": "have an exam + in + 一段時間",
+      "explanation": "從現在算起三週後，用 in three weeks。have our final exam 表示有期末考。"
+    },
+    {
+      "pattern": "prepare for + 考試；have + 時間 + left",
+      "explanation": "考生準備應考時用 prepare for an exam。還有多少時間用 have two to three weeks left。"
+    },
+    {
+      "pattern": "Why + don't / doesn't + 主詞 + 動詞原形？",
+      "explanation": "直接問句中，don't 放在 we 前面。the past tense 是指正在討論的時態。"
+    },
+    {
+      "pattern": "spend time + V-ing；understand how + 主詞 + 動詞",
+      "explanation": "表示把時間花在一個活動上，用 spend time reading。how things worked 是間接問句，保留主詞在動詞前。used to 對應前文談到的過去情況。"
+    },
+    {
+      "pattern": "develop expertise in + 領域",
+      "explanation": "expertise 是不可數名詞，表示專業知識或能力。搭配 in 表達專業所在的領域。也可以說 become an expert in your field。"
+    },
+    {
+      "pattern": "will definitely + 原形動詞；the number of + 複數名詞",
+      "explanation": "預測未來時用 will definitely reduce。the number of jobs 表達職缺數量，適合談整體就業。"
+    },
+    {
+      "pattern": "want + 人 + to + 動詞原形",
+      "explanation": "說希望某人做某事時，用 want someone to do。at work 表示在工作時或在工作場所。"
+    }
   ]
 }

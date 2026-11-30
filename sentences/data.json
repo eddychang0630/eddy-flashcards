@@ -3602,6 +3602,206 @@
       "audio_answer": "audio/ddb4974649946777071b.mp3"
     },
     {
+      "id": "class-20261130-01",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "我想我最近睡得不太好。",
+      "question_en": "",
+      "answer_en": "I guess I haven't been sleeping well lately.",
+      "answer_zh": "我想我最近睡得不太好。",
+      "original": "I guess recently I don't have a good sleep quality.",
+      "timecode": "00:40–00:46",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "描述最近一段時間反覆發生的情況，可以用 haven't been sleeping well。sleep quality 可作名詞使用，例如 My sleep quality has been poor lately。",
+        "pattern": "I haven't been + V-ing + lately"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/7ae78015e2db564e3c62.mp3"
+    },
+    {
+      "id": "class-20261130-02",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "昨天我去參加了一位好友的求婚。",
+      "question_en": "",
+      "answer_en": "Yesterday, I went to a close friend's proposal.",
+      "answer_zh": "昨天我去參加了一位好友的求婚。",
+      "original": "And then yesterday I joined a proposal for my close friend.",
+      "timecode": "00:47–00:56",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "出席一場活動可用 went to。a close friend's proposal 把「一位好朋友的求婚」和出席的動作說清楚。",
+        "pattern": "went to + 人的所有格 + 活動"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/66861a240a125e7af97b.mp3"
+    },
+    {
+      "id": "class-20261130-03",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "我晚餐吃了牛肉麵。",
+      "question_en": "",
+      "answer_en": "I had beef noodles for dinner.",
+      "answer_zh": "我晚餐吃了牛肉麵。",
+      "original": "I had the beef noodle for my dinner.",
+      "timecode": "15:07–15:12",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "說晚餐吃什麼用 for dinner。beef noodles 通常用複數。如果要指出是一碗湯麵，也可以說 a bowl of beef noodle soup。",
+        "pattern": "have + 食物 + for dinner"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/38f4562bd173eb62ccf0.mp3"
+    },
+    {
+      "id": "class-20261130-04",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "我才發現我們三週後就要期末考了。",
+      "question_en": "",
+      "answer_en": "I just realized we have our final exam in three weeks.",
+      "answer_zh": "我才發現我們三週後就要期末考了。",
+      "original": "And then I just noticed that after three weeks later, we need the final exam.",
+      "timecode": "16:15–16:28",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "從現在算起三週後，用 in three weeks。have our final exam 表示有期末考。",
+        "pattern": "have an exam + in + 一段時間"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/9983fbf6b9d5729fcddd.mp3"
+    },
+    {
+      "id": "class-20261130-05",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "我這週就打算開始準備考試，因為只剩兩到三週。",
+      "question_en": "",
+      "answer_en": "I'm going to start preparing for the exam this week because I only have two to three weeks left.",
+      "answer_zh": "我這週就打算開始準備考試，因為只剩兩到三週。",
+      "original": "So I will prepare this exam from this week because I only left 2 to 3 weeks.",
+      "timecode": "16:53–16:59",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "考生準備應考時用 prepare for an exam。還有多少時間用 have two to three weeks left。",
+        "pattern": "prepare for + 考試；have + 時間 + left"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/e4214c809ceae8c06173.mp3"
+    },
+    {
+      "id": "class-20261130-06",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "可是為什麼這裡不用過去式？",
+      "question_en": "",
+      "answer_en": "But why don't we use the past tense?",
+      "answer_zh": "可是為什麼這裡不用過去式？",
+      "original": "But why we don't use past tense?",
+      "timecode": "19:37–19:39",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "直接問句中，don't 放在 we 前面。the past tense 是指正在討論的時態。",
+        "pattern": "Why + don't / doesn't + 主詞 + 動詞原形？"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/aa539beb695982faf798.mp3"
+    },
+    {
+      "id": "class-20261130-07",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "以前你得花很多時間讀書，才能弄懂事情是怎麼運作的。",
+      "question_en": "",
+      "answer_en": "You used to spend a lot of time reading books to understand how things worked.",
+      "answer_zh": "以前你得花很多時間讀書，才能弄懂事情是怎麼運作的。",
+      "original": "You need to spend a lot of time to read a book, to understand how this working.",
+      "timecode": "28:18–28:31",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "表示把時間花在一個活動上，用 spend time reading。how things worked 是間接問句，保留主詞在動詞前。used to 對應前文談到的過去情況。",
+        "pattern": "spend time + V-ing；understand how + 主詞 + 動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/e9adbc35acd2f82ddf06.mp3"
+    },
+    {
+      "id": "class-20261130-08",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "所以你需要在自己的領域培養專業能力。",
+      "question_en": "",
+      "answer_en": "So you need to develop expertise in your field.",
+      "answer_zh": "所以你需要在自己的領域培養專業能力。",
+      "original": "So you need to become an expert from a field.",
+      "timecode": "30:13–30:25",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "expertise 是不可數名詞，表示專業知識或能力。搭配 in 表達專業所在的領域。也可以說 become an expert in your field。",
+        "pattern": "develop expertise in + 領域"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/0131d9b7a71ea80d7a47.mp3"
+    },
+    {
+      "id": "class-20261130-09",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "AI 肯定會讓人們能做的工作機會變少。",
+      "question_en": "",
+      "answer_en": "AI will definitely reduce the number of jobs available to people.",
+      "answer_zh": "AI 肯定會讓人們能做的工作機會變少。",
+      "original": "AI definitely reduce the human's job.",
+      "timecode": "42:15–42:18",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "預測未來時用 will definitely reduce。the number of jobs 表達職缺數量，適合談整體就業。",
+        "pattern": "will definitely + 原形動詞；the number of + 複數名詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/eefb1231fba2e4c0f675.mp3"
+    },
+    {
+      "id": "class-20261130-10",
+      "type": "class",
+      "date": "2026-11-30",
+      "category": "AI 與就業、GET 和 TAKE 的用法",
+      "prompt_zh": "他們希望員工在工作中使用 AI 工具。",
+      "question_en": "",
+      "answer_en": "They want their employees to use AI tools at work.",
+      "answer_zh": "他們希望員工在工作中使用 AI 工具。",
+      "original": "They want employees using AI tools during your jobs.",
+      "timecode": "43:19–43:24",
+      "source": "20261130/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "說希望某人做某事時，用 want someone to do。at work 表示在工作時或在工作場所。",
+        "pattern": "want + 人 + to + 動詞原形"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/ccdd79f9acd260e33e0b.mp3"
+    },
+    {
       "id": "scenario-class-clarify",
       "type": "scenario",
       "date": "",
@@ -3982,6 +4182,6 @@
       "audio_answer": "audio/28e1b584397f97d9fef4.mp3"
     }
   ],
-  "revision": "67bc2e154079",
-  "updated_at": "2026-11-23T14:14:43+00:00"
+  "revision": "24d7155c0585",
+  "updated_at": "2026-11-30T14:09:48+00:00"
 }
