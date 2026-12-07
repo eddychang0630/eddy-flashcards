@@ -779,5 +779,47 @@
       "pattern": "want + 人 + to + 動詞原形",
       "explanation": "說希望某人做某事時，用 want someone to do。at work 表示在工作時或在工作場所。"
     }
+  ],
+  "20261207": [
+    {
+      "pattern": "have a test + next Friday",
+      "explanation": "next Friday 本身就是時間片語，可以直接接在句尾。說已安排的考試時，可以用現在式 We have a test。只說星期五時可用 on Friday。"
+    },
+    {
+      "pattern": "have + 一段時間 + left + to + 原形動詞",
+      "explanation": "說剩下多少時間用 have one day left。接 to prepare 說明要用這段時間做什麼。"
+    },
+    {
+      "pattern": "help + 人 + 原形動詞；show + 人 + to + 地點",
+      "explanation": "help the groom show the guests 表達幫新郎做這件事。show guests to their seats 是帶賓客到座位的常用說法。多人各有座位，用 guests 和 seats。"
+    },
+    {
+      "pattern": "All the questions are multiple choice.",
+      "explanation": "questions 是複數，搭配 are。multiple choice 可放在 are 後面。直接修飾名詞時，用加連字號的 multiple-choice questions。"
+    },
+    {
+      "pattern": "book a table for + 時間",
+      "explanation": "訂餐廳座位用 book a table。for Saturday night 指用餐的時間。book the restaurant 有時可能讓人以為要包下整家店。"
+    },
+    {
+      "pattern": "I think + 物品 + be + 形容詞",
+      "explanation": "waterproof 是形容詞，直接用 is waterproof 就能說明設備防水。承接對話中的藍牙喇叭時，用 that speaker 指得更清楚。"
+    },
+    {
+      "pattern": "look up + when + 主詞 + would + 原形動詞",
+      "explanation": "look up 表示查資料。when the next model would come out 是間接問句，主詞放在 would 前面。come out 可用於產品上市。"
+    },
+    {
+      "pattern": "go there and have lunch",
+      "explanation": "there 是表示地點的副詞，接在 go 後面即可。表示吃午餐時常說 have lunch。"
+    },
+    {
+      "pattern": "have room to + 原形動詞；on our own",
+      "explanation": "room 在這裡表示發展的空間或餘地，前面可用 much。grow on our own 表達有機會自己摸索成長。"
+    },
+    {
+      "pattern": "haven't + 過去分詞 + yet",
+      "explanation": "現在完成式用 have 或 has 加過去分詞。write 的過去分詞是 written。goals for next year 指明是明年的目標，yet 放在句末表達到現在還沒完成。"
+    }
   ]
 }

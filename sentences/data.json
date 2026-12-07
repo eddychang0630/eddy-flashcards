@@ -3802,6 +3802,206 @@
       "audio_answer": "audio/ccdd79f9acd260e33e0b.mp3"
     },
     {
+      "id": "class-20261207-01",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "我們下週五有考試。",
+      "question_en": "",
+      "answer_en": "We have a test next Friday.",
+      "answer_zh": "我們下週五有考試。",
+      "original": "We'll have a test on next Friday.",
+      "timecode": "01:53–02:00",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "next Friday 本身就是時間片語，可以直接接在句尾。說已安排的考試時，可以用現在式 We have a test。只說星期五時可用 on Friday。",
+        "pattern": "have a test + next Friday"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/bc4b9d735a0c379f7047.mp3"
+    },
+    {
+      "id": "class-20261207-02",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "我只剩一天可以準備。",
+      "question_en": "",
+      "answer_en": "I only have one day left to prepare.",
+      "answer_zh": "我只剩一天可以準備。",
+      "original": "I only left one day to prepare.",
+      "timecode": "03:16–03:21",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "說剩下多少時間用 have one day left。接 to prepare 說明要用這段時間做什麼。",
+        "pattern": "have + 一段時間 + left + to + 原形動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/66841b9618521c0c8035.mp3"
+    },
+    {
+      "id": "class-20261207-03",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "我和朋友只是幫新郎引導賓客入座。",
+      "question_en": "",
+      "answer_en": "My friend and I are just helping the groom show the guests to their seats.",
+      "answer_zh": "我和朋友只是幫新郎引導賓客入座。",
+      "original": "My friend and I only assist him to guide the guest to their seat.",
+      "timecode": "04:37–04:45",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "help the groom show the guests 表達幫新郎做這件事。show guests to their seats 是帶賓客到座位的常用說法。多人各有座位，用 guests 和 seats。",
+        "pattern": "help + 人 + 原形動詞；show + 人 + to + 地點"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/c79f826490997a241cba.mp3"
+    },
+    {
+      "id": "class-20261207-04",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "所有題目都是選擇題。",
+      "question_en": "",
+      "answer_en": "All the questions are multiple choice.",
+      "answer_zh": "所有題目都是選擇題。",
+      "original": "And then all questions is how to say you can choose the answer.",
+      "timecode": "08:05–08:11",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "questions 是複數，搭配 are。multiple choice 可放在 are 後面。直接修飾名詞時，用加連字號的 multiple-choice questions。",
+        "pattern": "All the questions are multiple choice."
+      },
+      "audio_question": "",
+      "audio_answer": "audio/342ba45c5f8c0d08b2dc.mp3"
+    },
+    {
+      "id": "class-20261207-05",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "我真的很想訂到星期六晚上的位子。",
+      "question_en": "",
+      "answer_en": "I really want to book a table for Saturday night.",
+      "answer_zh": "我真的很想訂到星期六晚上的位子。",
+      "original": "I really want to book the restaurant on Saturday night.",
+      "timecode": "12:09–12:16",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "訂餐廳座位用 book a table。for Saturday night 指用餐的時間。book the restaurant 有時可能讓人以為要包下整家店。",
+        "pattern": "book a table for + 時間"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/bc306f5deea94d4d775f.mp3"
+    },
+    {
+      "id": "class-20261207-06",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "我覺得那台喇叭是防水的。",
+      "question_en": "",
+      "answer_en": "I think that speaker is waterproof.",
+      "answer_zh": "我覺得那台喇叭是防水的。",
+      "original": "So that machine, I think it have the waterproof function.",
+      "timecode": "17:22–17:29",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "waterproof 是形容詞，直接用 is waterproof 就能說明設備防水。承接對話中的藍牙喇叭時，用 that speaker 指得更清楚。",
+        "pattern": "I think + 物品 + be + 形容詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/8f6f82d2503cf21fe1ef.mp3"
+    },
+    {
+      "id": "class-20261207-07",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "我查了下一代機型什麼時候會推出。",
+      "question_en": "",
+      "answer_en": "I looked up when the next model would come out.",
+      "answer_zh": "我查了下一代機型什麼時候會推出。",
+      "original": "I searched what day is the next generation will come up.",
+      "timecode": "20:02–20:08",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "look up 表示查資料。when the next model would come out 是間接問句，主詞放在 would 前面。come out 可用於產品上市。",
+        "pattern": "look up + when + 主詞 + would + 原形動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/b2e09c08aad7a25a640a.mp3"
+    },
+    {
+      "id": "class-20261207-08",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "我們可以去那裡吃午餐。",
+      "question_en": "",
+      "answer_en": "We can go there and have lunch.",
+      "answer_zh": "我們可以去那裡吃午餐。",
+      "original": "We can go to there and have a lunch.",
+      "timecode": "36:48–36:51",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "there 是表示地點的副詞，接在 go 後面即可。表示吃午餐時常說 have lunch。",
+        "pattern": "go there and have lunch"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/739f9d2ecfb225121d3a.mp3"
+    },
+    {
+      "id": "class-20261207-09",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "我們沒有太多空間自己摸索成長，對吧？",
+      "question_en": "",
+      "answer_en": "We don't have much room to grow on our own, right?",
+      "answer_zh": "我們沒有太多空間自己摸索成長，對吧？",
+      "original": "We don't have really much room to develop by ourselves, right?",
+      "timecode": "41:53–42:00",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "room 在這裡表示發展的空間或餘地，前面可用 much。grow on our own 表達有機會自己摸索成長。",
+        "pattern": "have room to + 原形動詞；on our own"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/6f2d9deadfeb5e59e662.mp3"
+    },
+    {
+      "id": "class-20261207-10",
+      "type": "class",
+      "date": "2026-12-07",
+      "category": "核心家庭與大家庭、婚禮及生活詞彙",
+      "prompt_zh": "我還沒寫下明年的目標。",
+      "question_en": "",
+      "answer_en": "I haven't written down my goals for next year yet.",
+      "answer_zh": "我還沒寫下明年的目標。",
+      "original": "I haven't write down the year goals.",
+      "timecode": "54:26–54:32",
+      "source": "20261207/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "現在完成式用 have 或 has 加過去分詞。write 的過去分詞是 written。goals for next year 指明是明年的目標，yet 放在句末表達到現在還沒完成。",
+        "pattern": "haven't + 過去分詞 + yet"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/5c41f981d783cba6b578.mp3"
+    },
+    {
       "id": "scenario-class-clarify",
       "type": "scenario",
       "date": "",
@@ -4182,6 +4382,6 @@
       "audio_answer": "audio/28e1b584397f97d9fef4.mp3"
     }
   ],
-  "revision": "24d7155c0585",
-  "updated_at": "2026-11-30T14:09:48+00:00"
+  "revision": "9b73d2479b4f",
+  "updated_at": "2026-12-07T14:16:22+00:00"
 }
