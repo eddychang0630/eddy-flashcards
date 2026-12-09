@@ -55,8 +55,13 @@ self.addEventListener('fetch', event => {
   if (url.origin !== self.location.origin || !url.pathname.startsWith(APP_PATH) ||
       SUB_APP_PATHS.some(path => url.pathname === path || url.pathname.startsWith(path + '/'))) return;
 
-  if (url.pathname === EXPRESSIONS_PATH || url.pathname.startsWith(EXPRESSIONS_PATH + '/')) {
-    const guidePage = [EXPRESSIONS_PATH, EXPRESSIONS_PATH + '/', EXPRESSIONS_PATH + '/index.html'];
+  if (url.pathname === EXPRESSIONS_PATH) {
+    url.pathname += '/';
+    event.respondWith(Response.redirect(url.href, 308));
+    return;
+  }
+  if (url.pathname.startsWith(EXPRESSIONS_PATH + '/')) {
+    const guidePage = [EXPRESSIONS_PATH + '/', EXPRESSIONS_PATH + '/index.html'];
     event.respondWith(loadAppPage(request, guidePage.includes(url.pathname) ? './expressions/' : null));
     return;
   }

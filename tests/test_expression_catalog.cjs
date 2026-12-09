@@ -104,6 +104,9 @@ test('the installed vocabulary App opens the cached guide and catalog offline', 
     });
     return response;
   }
+  const redirect = await request('expressions?from=home', 'navigate');
+  assert.equal(redirect.status, 308);
+  assert.equal(redirect.headers.get('Location'), scope + 'expressions/?from=home');
   assert.equal(await (await request('expressions/?from=home', 'navigate')).text(), 'expression guide');
   assert.equal(await (await request('expressions/catalog.mjs', 'cors')).text(), 'bilingual catalog');
   for (const path of ['expressions/', 'expressions/catalog.mjs', 'expressions/browse.mjs', 'expressions/style.css']) {

@@ -1,4 +1,5 @@
 import { entries, groups, meaningFor, selectGroup } from "./catalog.mjs";
+import { installOpenRefresh } from "../app-updates.js";
 
 const modeLinks = document.querySelectorAll("[data-mode]");
 const topicLinks = document.getElementById("topics");
@@ -80,3 +81,7 @@ list.addEventListener("click", event => {
 
 window.addEventListener("hashchange", render);
 render();
+installOpenRefresh({
+  manifestUrl: "../app-version.json",
+  storageKey: "eddy-vocabulary-version",
+});
