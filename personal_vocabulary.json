@@ -583,5 +583,18 @@
     "antonym_meaning": "恢復；重新開始",
     "word_forms": "Noun: suspension（暫停；中止）; Past tense / past participle: suspended; -ing form: suspending",
     "date": "2026-11-17"
+  },
+  {
+    "word": "as luck would have it",
+    "pos": "Idiom",
+    "meaning": "碰巧；偏偏",
+    "example": "As luck would have it, I ran into an old friend at the airport.",
+    "translation": "真巧，我在機場碰到一位老朋友。",
+    "synonyms": "as it happened; by chance",
+    "synonym_meaning": "碰巧；偶然地",
+    "antonyms": "—",
+    "antonym_meaning": "—",
+    "word_forms": "",
+    "date": "2026-12-09"
   }
 ]
