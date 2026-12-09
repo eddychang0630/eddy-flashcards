@@ -2,6 +2,7 @@ const CACHE_PREFIX = 'eddy-flashcard-';
 const CACHE_NAME = 'eddy-flashcard-v6';
 const APP_PATH = new URL(self.registration.scope).pathname;
 const SUB_APP_PATHS = ['sentences', 'speaking'].map(name => APP_PATH + name);
+const EXPRESSIONS_PATH = APP_PATH + 'expressions';
 const urlsToCache = [
   './',
   './index.html',
@@ -10,7 +11,11 @@ const urlsToCache = [
   './icon-192-v2.png',
   './icon-512-v2.png',
   './apple-touch-icon-v2.png',
-  './favicon-v2.ico'
+  './favicon-v2.ico',
+  './expressions/',
+  './expressions/style.css',
+  './expressions/browse.mjs',
+  './expressions/catalog.mjs'
 ];
 
 // 安裝 Service Worker 並快取資源
@@ -49,6 +54,12 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith(APP_PATH) ||
       SUB_APP_PATHS.some(path => url.pathname === path || url.pathname.startsWith(path + '/'))) return;
+
+  if (url.pathname === EXPRESSIONS_PATH || url.pathname.startsWith(EXPRESSIONS_PATH + '/')) {
+    const guidePage = [EXPRESSIONS_PATH, EXPRESSIONS_PATH + '/', EXPRESSIONS_PATH + '/index.html'];
+    event.respondWith(loadAppPage(request, guidePage.includes(url.pathname) ? './expressions/' : null));
+    return;
+  }
 
   if (url.pathname === APP_PATH + 'app-version.json') {
     event.respondWith(fetch(new Request(request, { cache: 'no-store' })));

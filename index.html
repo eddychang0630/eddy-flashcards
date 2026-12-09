@@ -95,6 +95,8 @@
     .source-btn { flex: 1; min-height: 36px; padding: 6px 12px; border: 0; border-radius: 6px; font: inherit; font-size: 0.8rem; font-weight: 700; background: transparent; color: var(--muted); cursor: pointer; letter-spacing: 0; }
     .source-btn.active { background: var(--card-bg); color: var(--text); box-shadow: inset 0 -2px var(--primary); }
     .source-btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 1px; }
+    .source-link { display: grid; place-items: center; text-align: center; text-decoration: none; }
+    .source-link:hover { background: var(--card-bg); color: var(--text); }
     #empty-vocabulary { margin: auto; padding: 24px; color: var(--muted); text-align: center; }
 
     /* Date Filter Bar */
@@ -358,6 +360,7 @@
   <div id="source-bar" role="group" aria-label="單字分類">
     <button class="source-btn active" id="source-class" type="button" onclick="setSourceFilter('class')" aria-pressed="true">課堂單字</button>
     <button class="source-btn" id="source-life" type="button" onclick="setSourceFilter('life')" aria-pressed="false">生活單字</button>
+    <a class="source-btn source-link" href="expressions/">口說開頭與轉接</a>
   </div>
   <div id="date-bar">
     <button class="dpill" onclick="setDateFilter('')" id="dpill-all">全部 (716)</button>

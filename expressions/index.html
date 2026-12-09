@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14141d">
+  <title>口說開頭與轉接｜Eddy 英文字卡</title>
+  <link rel="icon" href="../icon-192-v2.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="browse.mjs"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <a class="back" href="../">← 英文字卡</a>
+      <h1>口說開頭與轉接</h1>
+    </header>
+    <nav class="mode-switch" aria-label="查找方式">
+      <a href="#meaning" data-mode="meaning">按中文意思</a>
+      <a href="#purpose" data-mode="purpose">按說話目的</a>
+    </nav>
+    <div class="browse">
+      <nav id="topics" class="topic-links" aria-label="中文意思"></nav>
+      <div class="topic-picker">
+        <label for="topic-select" id="topic-label">中文意思</label>
+        <select id="topic-select"></select>
+      </div>
+      <section class="results" aria-labelledby="group-title">
+        <header class="group-header">
+          <h2 id="group-title" tabindex="-1" aria-live="polite"></h2>
+          <p id="group-tip"></p>
+        </header>
+        <div id="expressions" class="expression-list"></div>
+      </section>
+    </div>
+    <noscript><p>請啟用 JavaScript 來瀏覽口說用法。</p></noscript>
+  </main>
+  <template id="expression-card">
+    <article class="expression">
+      <div class="expression-header">
+        <h3 data-field="phrase" lang="en"></h3>
+        <span class="role" data-field="role"></span>
+      </div>
+      <div class="pattern">
+        <span>接法</span>
+        <p data-field="pattern"></p>
+      </div>
+      <dl class="definitions">
+        <dt>英文解釋</dt>
+        <dd data-field="definition" lang="en"></dd>
+        <dt>中文解釋</dt>
+        <dd data-field="meaning"></dd>
+      </dl>
+      <div class="example">
+        <span>例句</span>
+        <p data-field="example" lang="en"></p>
+        <p data-field="translation"></p>
+      </div>
+      <a class="compare" data-compare hidden></a>
+    </article>
+  </template>
+</body>
+</html>
