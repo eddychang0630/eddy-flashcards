@@ -35,10 +35,18 @@
     </div>
     <noscript><p>請啟用 JavaScript 來瀏覽口說用法。</p></noscript>
   </main>
+  <div id="expression-audio-status" class="expression-audio-status" role="status"></div>
   <template id="expression-card">
     <article class="expression">
       <div class="expression-header">
-        <h3 data-field="phrase" lang="en"></h3>
+        <div class="audio-row">
+          <h3 data-field="phrase" lang="en"></h3>
+          <button class="pronunciation" type="button" data-audio="phrase" aria-pressed="false">
+            <span class="play-symbol" aria-hidden="true">▶</span>
+            <span class="stop-symbol" aria-hidden="true">■</span>
+            聽片語
+          </button>
+        </div>
         <span class="role" data-field="role"></span>
       </div>
       <div class="pattern">
@@ -52,7 +60,14 @@
         <dd data-field="meaning"></dd>
       </dl>
       <div class="example">
-        <span>例句</span>
+        <div class="audio-row">
+          <span class="example-label">例句</span>
+          <button class="pronunciation" type="button" data-audio="example" aria-pressed="false">
+            <span class="play-symbol" aria-hidden="true">▶</span>
+            <span class="stop-symbol" aria-hidden="true">■</span>
+            聽例句
+          </button>
+        </div>
         <p data-field="example" lang="en"></p>
         <p data-field="translation"></p>
       </div>

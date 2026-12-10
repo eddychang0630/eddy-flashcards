@@ -1,4 +1,6 @@
 import { entries, groups, meaningFor, selectGroup } from "./catalog.mjs";
+import { audioPaths } from "./audio-paths.mjs";
+import { createPlayback } from "./playback.mjs";
 import { installOpenRefresh } from "../app-updates.js";
 
 const modeLinks = document.querySelectorAll("[data-mode]");
@@ -9,6 +11,11 @@ const title = document.getElementById("group-title");
 const tip = document.getElementById("group-tip");
 const list = document.getElementById("expressions");
 const template = document.getElementById("expression-card");
+const audioStatus = document.getElementById("expression-audio-status");
+const playback = createPlayback({
+  Audio, navigator,
+  reportError(message) { audioStatus.textContent = message; },
+});
 let visibleMode;
 let focusResults = false;
 
@@ -39,6 +46,14 @@ function renderCard(id, mode) {
   for (const field of card.querySelectorAll("[data-field]")) {
     field.textContent = entry[field.dataset.field];
   }
+  for (const button of card.querySelectorAll("[data-audio]")) {
+    const kind = button.dataset.audio;
+    const path = audioPaths[id]?.[kind];
+    const name = kind === "phrase" ? "播放片語" : "播放例句";
+    button.setAttribute("aria-label", name + " " + entry.phrase);
+    button.hidden = !path;
+    if (path) button.dataset.source = "../" + path;
+  }
   if (mode === "purpose") {
     const related = meaningFor(id);
     const compare = card.querySelector("[data-compare]");
@@ -50,6 +65,7 @@ function renderCard(id, mode) {
 }
 
 function render() {
+  playback.stop();
   const { mode, group } = selectGroup(location.hash);
   if (mode !== visibleMode) {
     renderTopics(mode);
@@ -73,6 +89,11 @@ topicSelect.addEventListener("change", () => {
 });
 
 list.addEventListener("click", event => {
+  const audioButton = event.target.closest("[data-audio]");
+  if (audioButton) {
+    playback.toggle(audioButton, audioButton.dataset.source);
+    return;
+  }
   if (event.target.closest("[data-compare]") &&
       !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
     focusResults = true;
@@ -80,6 +101,10 @@ list.addEventListener("click", event => {
 });
 
 window.addEventListener("hashchange", render);
+window.addEventListener("pagehide", playback.stop);
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) playback.stop();
+});
 render();
 installOpenRefresh({
   manifestUrl: "../app-version.json",

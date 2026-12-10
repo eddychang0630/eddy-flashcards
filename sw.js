@@ -15,7 +15,9 @@ const urlsToCache = [
   './expressions/',
   './expressions/style.css',
   './expressions/browse.mjs',
-  './expressions/catalog.mjs'
+  './expressions/catalog.mjs',
+  './expressions/audio-paths.mjs',
+  './expressions/playback.mjs'
 ];
 
 // 安裝 Service Worker 並快取資源

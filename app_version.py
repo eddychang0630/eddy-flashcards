@@ -9,7 +9,7 @@ APP_FILES = {
     "vocabulary": (
         "index.html", "vocab_data.json", "app-updates.js", "sw.js", "manifest.json",
         "expressions/index.html", "expressions/style.css", "expressions/browse.mjs",
-        "expressions/catalog.mjs",
+        "expressions/catalog.mjs", "expressions/audio-paths.mjs", "expressions/playback.mjs",
     ),
     "sentences": ("index.html", "app.js", "data.json", "style.css", "navigation.css", "sw.js", "manifest.json"),
 }
