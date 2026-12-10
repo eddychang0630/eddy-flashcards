@@ -32,7 +32,7 @@ test('speech goals surface short choices and link back to the same uses under me
   assert.ok(selectGroup('#purpose/final-point').group.ids.includes('last-but-not-least'));
 });
 
-test('every listed use has bilingual definitions, a pattern, and a translated example', async () => {
+test('every listed use has bilingual definitions, a pattern, and at least two translated examples', async () => {
   const { entries, groups, selectGroup } = await loadCatalog();
   const linked = new Set();
   for (const mode of Object.keys(groups)) {
@@ -51,9 +51,26 @@ test('every listed use has bilingual definitions, a pattern, and a translated ex
   }
   assert.deepEqual([...linked].sort(), Object.keys(entries).sort());
   for (const [id, entry] of Object.entries(entries)) {
-    for (const field of ['phrase', 'role', 'pattern', 'definition', 'meaning', 'example', 'translation']) {
+    for (const field of ['phrase', 'role', 'pattern', 'definition', 'meaning']) {
       assert.ok(entry[field]?.trim(), `${id}: ${field}`);
     }
+    assert.ok(entry.examples?.length >= 2, id);
+    for (const example of entry.examples) {
+      assert.ok(example.en.trim() && example.zh.trim(), id);
+    }
+  }
+});
+
+test('alternatives in a meaning group have distinct English examples and Chinese translations', async () => {
+  const { entries, groups } = await loadCatalog();
+  const stem = text => text.toLowerCase()
+    .replace(/^(?:although|even though|though|despite|in spite of|while|as much as)\s+/u, '')
+    .replace(/[^\p{L}\p{N}]/gu, '');
+  for (const group of groups.meaning) {
+    const examples = group.ids.flatMap(id => entries[id].examples ?? []);
+    assert.ok(examples.length >= group.ids.length * 2, group.title);
+    assert.equal(new Set(examples.map(example => stem(example.en))).size, examples.length, group.title);
+    assert.equal(new Set(examples.map(example => stem(example.zh))).size, examples.length, group.title);
   }
 });
 

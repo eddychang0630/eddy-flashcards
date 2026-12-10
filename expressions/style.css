@@ -199,8 +199,13 @@ h1 {
 .definitions { margin: .65rem 0; }
 .definitions dt:not(:first-child) { margin-top: .5rem; }
 .definitions dd { margin: .15rem 0 0; color: var(--muted); }
-.example { padding-top: .55rem; border-top: 1px solid var(--line); }
-.example [data-field="translation"] { color: var(--muted); }
+.examples { padding-top: .55rem; border-top: 1px solid var(--line); }
+.example-list { margin: .3rem 0 0; padding-inline-start: 1.35rem; }
+.example::marker { color: var(--accent); }
+.example + .example { margin-top: .7rem; padding-top: .7rem; border-top: 1px solid var(--line); }
+.example-line { display: flex; align-items: start; gap: .5rem; }
+.example-line p { flex: 1; min-width: 0; }
+.example [data-example-zh] { color: var(--muted); }
 
 .expression-audio-status {
   position: fixed;

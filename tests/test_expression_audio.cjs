@@ -1,4 +1,5 @@
 const assert = require('node:assert/strict');
+const { createHash } = require('node:crypto');
 const { existsSync, statSync } = require('node:fs');
 const { join } = require('node:path');
 const { test } = require('node:test');
@@ -12,18 +13,24 @@ function load(name) {
   return import(pathToFileURL(path).href);
 }
 
-test('every guide entry resolves both pronunciations to published clips', async () => {
+test('every guide entry and every example resolve to their own pronunciation clips', async () => {
   const { entries } = await load('catalog.mjs');
   const { audioPaths } = await load('audio-paths.mjs');
   assert.deepEqual(Object.keys(audioPaths).sort(), Object.keys(entries).sort());
   for (const [id, paths] of Object.entries(audioPaths)) {
-    for (const kind of ['phrase', 'example']) {
-      assert.match(paths[kind], /^audio\/[0-9a-f]{20}\.mp3$/);
-      assert.ok(statSync(join(root, paths[kind])).size > 0, id + ' ' + kind);
+    assert.ok(paths.examples?.length >= 2, id);
+    assert.equal(paths.examples.length, entries[id].examples.length, id);
+    for (const [index, example] of entries[id].examples.entries()) {
+      const hash = createHash('sha256').update('am_puck\0' + example.en.trim()).digest('hex').slice(0, 20);
+      assert.equal(paths.examples[index], 'audio/' + hash + '.mp3', id);
+    }
+    for (const path of [paths.phrase, ...paths.examples]) {
+      assert.match(path, /^audio\/[0-9a-f]{20}\.mp3$/);
+      assert.ok(statSync(join(root, path)).size > 0, id);
     }
   }
   assert.equal(audioPaths['as-luck'].phrase, 'audio/485ce7734c22c76f110c.mp3');
-  assert.equal(audioPaths['last-but-not-least'].example, 'audio/c619e8555f0182238920.mp3');
+  assert.equal(audioPaths['last-but-not-least'].examples[0], 'audio/c619e8555f0182238920.mp3');
   assert.equal(audioPaths['though-clause'].phrase, audioPaths['though-end'].phrase);
 });
 

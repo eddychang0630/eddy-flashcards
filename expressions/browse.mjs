@@ -11,6 +11,7 @@ const title = document.getElementById("group-title");
 const tip = document.getElementById("group-tip");
 const list = document.getElementById("expressions");
 const template = document.getElementById("expression-card");
+const exampleTemplate = document.getElementById("expression-example");
 const audioStatus = document.getElementById("expression-audio-status");
 const playback = createPlayback({
   Audio, navigator,
@@ -40,20 +41,32 @@ function renderTopics(mode) {
   topicSelect.replaceChildren(...groups[mode].map(group => new Option(group.title, group.id)));
 }
 
+function bindAudio(button, path, label) {
+  button.setAttribute("aria-label", label);
+  button.hidden = !path;
+  if (path) button.dataset.source = "../" + path;
+}
+
 function renderCard(id, mode) {
   const entry = entries[id];
+  const paths = audioPaths[id];
   const card = template.content.cloneNode(true);
   for (const field of card.querySelectorAll("[data-field]")) {
     field.textContent = entry[field.dataset.field];
   }
-  for (const button of card.querySelectorAll("[data-audio]")) {
-    const kind = button.dataset.audio;
-    const path = audioPaths[id]?.[kind];
-    const name = kind === "phrase" ? "播放片語" : "播放例句";
-    button.setAttribute("aria-label", name + " " + entry.phrase);
-    button.hidden = !path;
-    if (path) button.dataset.source = "../" + path;
-  }
+  bindAudio(card.querySelector("[data-audio]"), paths?.phrase, "播放片語 " + entry.phrase);
+  const examples = card.querySelector("[data-examples]");
+  entry.examples.forEach((value, index) => {
+    const row = exampleTemplate.content.cloneNode(true);
+    row.querySelector("[data-example-en]").textContent = value.en;
+    row.querySelector("[data-example-zh]").textContent = value.zh;
+    bindAudio(
+      row.querySelector("[data-audio]"),
+      paths?.examples?.[index],
+      "播放第 " + (index + 1) + " 句 " + entry.phrase,
+    );
+    examples.append(row);
+  });
   if (mode === "purpose") {
     const related = meaningFor(id);
     const compare = card.querySelector("[data-compare]");

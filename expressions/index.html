@@ -59,20 +59,25 @@
         <dt>中文解釋</dt>
         <dd data-field="meaning"></dd>
       </dl>
-      <div class="example">
-        <div class="audio-row">
-          <span class="example-label">例句</span>
-          <button class="pronunciation" type="button" data-audio="example" aria-pressed="false">
-            <span class="play-symbol" aria-hidden="true">▶</span>
-            <span class="stop-symbol" aria-hidden="true">■</span>
-            聽例句
-          </button>
-        </div>
-        <p data-field="example" lang="en"></p>
-        <p data-field="translation"></p>
+      <div class="examples">
+        <span class="example-label">例句</span>
+        <ol class="example-list" data-examples></ol>
       </div>
       <a class="compare" data-compare hidden></a>
     </article>
+  </template>
+  <template id="expression-example">
+    <li class="example">
+      <div class="example-line">
+        <p lang="en" data-example-en></p>
+        <button class="pronunciation" type="button" data-audio="example" aria-pressed="false">
+          <span class="play-symbol" aria-hidden="true">▶</span>
+          <span class="stop-symbol" aria-hidden="true">■</span>
+          聽例句
+        </button>
+      </div>
+      <p data-example-zh></p>
+    </li>
   </template>
 </body>
 </html>

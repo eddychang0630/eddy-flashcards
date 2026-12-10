@@ -2,230 +2,401 @@
 export const audioPaths = {
   "although": {
     "phrase": "audio/033002dc84c9a6225076.mp3",
-    "example": "audio/ebc7a69fb07cd8b15870.mp3"
+    "examples": [
+      "audio/ebc7a69fb07cd8b15870.mp3",
+      "audio/9ee4400d6cca78ae316e.mp3"
+    ]
   },
   "though-clause": {
     "phrase": "audio/2f28215b64919d23d244.mp3",
-    "example": "audio/5fc44e7cb60af9e579f2.mp3"
+    "examples": [
+      "audio/98508ecc732032f316a8.mp3",
+      "audio/2c2bcf51da494a091b7a.mp3"
+    ]
   },
   "even-though": {
     "phrase": "audio/0ce758ef9179627b4680.mp3",
-    "example": "audio/62c7e68caa2ff0d7f2f0.mp3"
+    "examples": [
+      "audio/859b11def8ac80961cde.mp3",
+      "audio/a2a3cca818ee1d1523fd.mp3"
+    ]
   },
   "despite": {
     "phrase": "audio/7babd841d64fde90fc03.mp3",
-    "example": "audio/5b56e44e6f04d6815195.mp3"
+    "examples": [
+      "audio/b62254cd75cd78e8352f.mp3",
+      "audio/1c8508f5dfd553bf6605.mp3"
+    ]
   },
   "in-spite-of": {
     "phrase": "audio/52ab852a722495c98687.mp3",
-    "example": "audio/06f138dbf7cba4ef1d03.mp3"
+    "examples": [
+      "audio/06f138dbf7cba4ef1d03.mp3",
+      "audio/cb57409a75c0c6570536.mp3"
+    ]
   },
   "while-concession": {
     "phrase": "audio/30adc2376116ac57d0e2.mp3",
-    "example": "audio/fdebceceb5c72a047a2b.mp3"
+    "examples": [
+      "audio/fdebceceb5c72a047a2b.mp3",
+      "audio/fad03ea7db4adfb08a94.mp3"
+    ]
   },
   "as-much-as": {
     "phrase": "audio/a940c0fd50b3babed484.mp3",
-    "example": "audio/90d4dc743942799b9423.mp3"
+    "examples": [
+      "audio/90d4dc743942799b9423.mp3",
+      "audio/c3e4c945d92381603327.mp3"
+    ]
   },
   "but": {
     "phrase": "audio/4fc4b00c486b12d24ca4.mp3",
-    "example": "audio/b5450613a7ee38ec01b9.mp3"
+    "examples": [
+      "audio/b5450613a7ee38ec01b9.mp3",
+      "audio/5ec4f3e58120c3c20afe.mp3"
+    ]
   },
   "though-end": {
     "phrase": "audio/2f28215b64919d23d244.mp3",
-    "example": "audio/310bbbc83f9aca8185ba.mp3"
+    "examples": [
+      "audio/310bbbc83f9aca8185ba.mp3",
+      "audio/44dae46e16ef288ab369.mp3"
+    ]
   },
   "that-said": {
     "phrase": "audio/07a830f7979be17f77b7.mp3",
-    "example": "audio/b635be042400023669a0.mp3"
+    "examples": [
+      "audio/b635be042400023669a0.mp3",
+      "audio/149b129627ed81da1a73.mp3"
+    ]
   },
   "however": {
     "phrase": "audio/2513c753e8acaafb9dbc.mp3",
-    "example": "audio/0bbe5626ed43fba8fa57.mp3"
+    "examples": [
+      "audio/0bbe5626ed43fba8fa57.mp3",
+      "audio/fe8ac44dbb4121aaf90d.mp3"
+    ]
   },
   "still-contrast": {
     "phrase": "audio/147b92bb9b7ae4b28f62.mp3",
-    "example": "audio/57de0fd0a9a3d5a3b3dc.mp3"
+    "examples": [
+      "audio/57de0fd0a9a3d5a3b3dc.mp3",
+      "audio/f1b41d31b8061520cc33.mp3"
+    ]
   },
   "on-the-other-hand": {
     "phrase": "audio/03ffc3b52302525158eb.mp3",
-    "example": "audio/4a94559ced48ac3b439c.mp3"
+    "examples": [
+      "audio/42905dec6a3434dfe60a.mp3",
+      "audio/b45b7067c2759b30b16e.mp3"
+    ]
   },
   "see-your-point": {
     "phrase": "audio/beb3a768ef1ab71115e8.mp3",
-    "example": "audio/25b1e971e3d149d2ab81.mp3"
+    "examples": [
+      "audio/25b1e971e3d149d2ab81.mp3",
+      "audio/475a70a4b2f9b69990af.mp3"
+    ]
   },
   "because": {
     "phrase": "audio/5f22def31e90879a3f38.mp3",
-    "example": "audio/413b70d5bd5e2cffbbb0.mp3"
+    "examples": [
+      "audio/413b70d5bd5e2cffbbb0.mp3",
+      "audio/970e0c70ec15d2c5e0b1.mp3"
+    ]
   },
   "since-reason": {
     "phrase": "audio/1d8f56927e9d045d900b.mp3",
-    "example": "audio/28bb6c55061baeca5e68.mp3"
+    "examples": [
+      "audio/28bb6c55061baeca5e68.mp3",
+      "audio/9b6673cba99ff02ae785.mp3"
+    ]
   },
   "the-thing-is": {
     "phrase": "audio/6c5c4f7eab64fba6e746.mp3",
-    "example": "audio/731f15759f495b33c541.mp3"
+    "examples": [
+      "audio/731f15759f495b33c541.mp3",
+      "audio/058e1369f8754be9e36c.mp3"
+    ]
   },
   "so": {
     "phrase": "audio/01746573fd602a9127f1.mp3",
-    "example": "audio/49feb139a82fc55449bb.mp3"
+    "examples": [
+      "audio/49feb139a82fc55449bb.mp3",
+      "audio/b88bafe51ca619a6385f.mp3"
+    ]
   },
   "thats-why": {
     "phrase": "audio/88d0814d991ae1346b55.mp3",
-    "example": "audio/53642270dd5f4d068adc.mp3"
+    "examples": [
+      "audio/53642270dd5f4d068adc.mp3",
+      "audio/ce120b39eb9bb4e37a79.mp3"
+    ]
   },
   "as-a-result": {
     "phrase": "audio/59ede1bc958e1ff8e2a1.mp3",
-    "example": "audio/e13e4560f7b03256c493.mp3"
+    "examples": [
+      "audio/e13e4560f7b03256c493.mp3",
+      "audio/6d0e7eb288123e5df4f5.mp3"
+    ]
   },
   "also": {
     "phrase": "audio/dd61eee45dc240f0cc39.mp3",
-    "example": "audio/127765f66ec876d21e15.mp3"
+    "examples": [
+      "audio/127765f66ec876d21e15.mp3",
+      "audio/16b2280a82c2729cde1a.mp3"
+    ]
   },
   "plus": {
     "phrase": "audio/825a25d12edaa8ef87a5.mp3",
-    "example": "audio/8070a3f32fa6333b8894.mp3"
+    "examples": [
+      "audio/8070a3f32fa6333b8894.mp3",
+      "audio/d07add606d070cfe9ecc.mp3"
+    ]
   },
   "another-thing": {
     "phrase": "audio/e32c5255c0e7276ddd7a.mp3",
-    "example": "audio/e98a2c095fde3064ed42.mp3"
+    "examples": [
+      "audio/e98a2c095fde3064ed42.mp3",
+      "audio/5a3d390e0e8eb4cc931e.mp3"
+    ]
   },
   "on-top-of-that": {
     "phrase": "audio/0b2667e69c3d84eeff61.mp3",
-    "example": "audio/ec2df872288ea263d4e0.mp3"
+    "examples": [
+      "audio/ec2df872288ea263d4e0.mp3",
+      "audio/94be0b1fe311aff641ff.mp3"
+    ]
   },
   "for-example": {
     "phrase": "audio/67cf00451d514368f61f.mp3",
-    "example": "audio/fd9f829810540e807d88.mp3"
+    "examples": [
+      "audio/fd9f829810540e807d88.mp3",
+      "audio/534e32d7878dcb5960a4.mp3"
+    ]
   },
   "for-instance": {
     "phrase": "audio/21820e77ffffff70413a.mp3",
-    "example": "audio/0a64c3706d32d3627534.mp3"
+    "examples": [
+      "audio/0a64c3706d32d3627534.mp3",
+      "audio/690b141258b477ab2f1c.mp3"
+    ]
   },
   "like-example": {
     "phrase": "audio/4f6672dce47314c7b296.mp3",
-    "example": "audio/06588b725b0a4f70edcf.mp3"
+    "examples": [
+      "audio/06588b725b0a4f70edcf.mp3",
+      "audio/ea87c5a35ad78083fb8c.mp3"
+    ]
   },
   "what-i-mean": {
     "phrase": "audio/1e2e81a7effcb2a56bf1.mp3",
-    "example": "audio/33d886edbf703efee442.mp3"
+    "examples": [
+      "audio/33d886edbf703efee442.mp3",
+      "audio/e26ba10cfc464b3c2f60.mp3"
+    ]
   },
   "in-other-words": {
     "phrase": "audio/5c723626076d9dc0b5e9.mp3",
-    "example": "audio/2ca2bf827b94c5238891.mp3"
+    "examples": [
+      "audio/2ca2bf827b94c5238891.mp3",
+      "audio/3d89be3f876e44db1f0d.mp3"
+    ]
   },
   "i-mean": {
     "phrase": "audio/2eb70e07c7f7e4d7af0d.mp3",
-    "example": "audio/5cc057463fef4e7791c6.mp3"
+    "examples": [
+      "audio/5cc057463fef4e7791c6.mp3",
+      "audio/ce1890750ec84a818bed.mp3"
+    ]
   },
   "i-think": {
     "phrase": "audio/9647584023daa8c99dee.mp3",
-    "example": "audio/b909cda44188b668ee70.mp3"
+    "examples": [
+      "audio/b909cda44188b668ee70.mp3",
+      "audio/06b0fc8e6d8cc7b045b3.mp3"
+    ]
   },
   "the-way-i-see-it": {
     "phrase": "audio/90210933c54d5e7c6eea.mp3",
-    "example": "audio/4dec7a701b8642840f45.mp3"
+    "examples": [
+      "audio/4dec7a701b8642840f45.mp3",
+      "audio/75ff93d9af5c90f3cfca.mp3"
+    ]
   },
   "if-you-ask-me": {
     "phrase": "audio/3ff74284988852a4d81c.mp3",
-    "example": "audio/082b1db71e145c1f0a00.mp3"
+    "examples": [
+      "audio/082b1db71e145c1f0a00.mp3",
+      "audio/2a05538a5ee27567a29e.mp3"
+    ]
   },
   "first-of-all": {
     "phrase": "audio/3899ab0df20e088e85d2.mp3",
-    "example": "audio/00fadf0d1519bceb3a65.mp3"
+    "examples": [
+      "audio/00fadf0d1519bceb3a65.mp3",
+      "audio/0b5a9f5739fd47ac2a15.mp3"
+    ]
   },
   "to-start-with": {
     "phrase": "audio/fc608dc8533575f8b61d.mp3",
-    "example": "audio/1778ce263ce426146f01.mp3"
+    "examples": [
+      "audio/1778ce263ce426146f01.mp3",
+      "audio/3ea82a2ca6cfa68c42b4.mp3"
+    ]
   },
   "then": {
     "phrase": "audio/631a75ea49674e1ce6e5.mp3",
-    "example": "audio/4065e83c7f094e33d298.mp3"
+    "examples": [
+      "audio/4065e83c7f094e33d298.mp3",
+      "audio/5946d1390edd14ce4bf3.mp3"
+    ]
   },
   "after-that": {
     "phrase": "audio/66f22ce4edcaaa504b5d.mp3",
-    "example": "audio/67319e0b4fd55a98c92c.mp3"
+    "examples": [
+      "audio/55db426c7add4e274dec.mp3",
+      "audio/39611849f45516db979d.mp3"
+    ]
   },
   "last-but-not-least": {
     "phrase": "audio/292adda3226074b3902a.mp3",
-    "example": "audio/c619e8555f0182238920.mp3"
+    "examples": [
+      "audio/c619e8555f0182238920.mp3",
+      "audio/be594067d1d7aa61916b.mp3"
+    ]
   },
   "finally-list": {
     "phrase": "audio/23ec9e4ef9bdafd6a848.mp3",
-    "example": "audio/267d01b8b82c81702457.mp3"
+    "examples": [
+      "audio/267d01b8b82c81702457.mp3",
+      "audio/46c60f39ae571e8cd551.mp3"
+    ]
   },
   "one-last-thing": {
     "phrase": "audio/1195829f4f05237091fa.mp3",
-    "example": "audio/f054f32033e1cf70b2e0.mp3"
+    "examples": [
+      "audio/f054f32033e1cf70b2e0.mp3",
+      "audio/132555d1fc943fa899ea.mp3"
+    ]
   },
   "overall": {
     "phrase": "audio/cf412027bf8fdae4c8b4.mp3",
-    "example": "audio/9f2be178b22a6ce9ab01.mp3"
+    "examples": [
+      "audio/9f2be178b22a6ce9ab01.mp3",
+      "audio/9f7d5f48ad6375ce3dc8.mp3"
+    ]
   },
   "to-wrap-up": {
     "phrase": "audio/d0cabc7b09060bb3fb86.mp3",
-    "example": "audio/022cdbbb56cf70910036.mp3"
+    "examples": [
+      "audio/022cdbbb56cf70910036.mp3",
+      "audio/c5b933dd09f45f2f50a1.mp3"
+    ]
   },
   "as-luck": {
     "phrase": "audio/485ce7734c22c76f110c.mp3",
-    "example": "audio/420d999a1284b11b4a81.mp3"
+    "examples": [
+      "audio/420d999a1284b11b4a81.mp3",
+      "audio/eca7b98fedae9bf12fb7.mp3"
+    ]
   },
   "just-so-happened": {
     "phrase": "audio/d421bf1a06b85ac3d4a6.mp3",
-    "example": "audio/686f87ccb31cd0a7eab9.mp3"
+    "examples": [
+      "audio/686f87ccb31cd0a7eab9.mp3",
+      "audio/beafa908323e55c3a2c6.mp3"
+    ]
   },
   "by-chance": {
     "phrase": "audio/d3ed65952b1a481b7080.mp3",
-    "example": "audio/8a650d08176554eaed81.mp3"
+    "examples": [
+      "audio/8a650d08176554eaed81.mp3",
+      "audio/50da5cf45d0f7fea041a.mp3"
+    ]
   },
   "it-turns-out": {
     "phrase": "audio/ef87188cfaccc0a2c6a2.mp3",
-    "example": "audio/525b32b99d70110eab52.mp3"
+    "examples": [
+      "audio/525b32b99d70110eab52.mp3",
+      "audio/c541754f96e985391634.mp3"
+    ]
   },
   "i-found-out": {
     "phrase": "audio/b197ff7d22b57009df08.mp3",
-    "example": "audio/37ad3a54a3253781e5a8.mp3"
+    "examples": [
+      "audio/37ad3a54a3253781e5a8.mp3",
+      "audio/d6a465a5053a5d5c126d.mp3"
+    ]
   },
   "guess-what": {
     "phrase": "audio/47ff3acc2682d9ae649d.mp3",
-    "example": "audio/473e73c73290bdee112c.mp3"
+    "examples": [
+      "audio/473e73c73290bdee112c.mp3",
+      "audio/68a9dce9e00750167aff.mp3"
+    ]
   },
   "youll-never-guess": {
     "phrase": "audio/dcc0619417a6988b98c4.mp3",
-    "example": "audio/720b2cd547e71298b394.mp3"
+    "examples": [
+      "audio/720b2cd547e71298b394.mp3",
+      "audio/5475fe132472f7a97ef5.mp3"
+    ]
   },
   "by-the-way": {
     "phrase": "audio/56041093610984aa50d6.mp3",
-    "example": "audio/d97a3ec5d88abf5352c1.mp3"
+    "examples": [
+      "audio/d97a3ec5d88abf5352c1.mp3",
+      "audio/f0f1a32631df264a77c1.mp3"
+    ]
   },
   "speaking-of": {
     "phrase": "audio/78c9c7f09db411d60ae9.mp3",
-    "example": "audio/5c6db002580a94bd8476.mp3"
+    "examples": [
+      "audio/5c6db002580a94bd8476.mp3",
+      "audio/6706c704f4790e5af122.mp3"
+    ]
   },
   "anyway-back-to": {
     "phrase": "audio/9cd89ee7c74baa6d35e9.mp3",
-    "example": "audio/22758756285436b4e53f.mp3"
+    "examples": [
+      "audio/22758756285436b4e53f.mp3",
+      "audio/197c28d61754a87f67e9.mp3"
+    ]
   },
   "let-me-think": {
     "phrase": "audio/135e2805af313bf30603.mp3",
-    "example": "audio/6bb6fa03321ec376a436.mp3"
+    "examples": [
+      "audio/6bb6fa03321ec376a436.mp3",
+      "audio/0e0f03adb5b275fd4fb6.mp3"
+    ]
   },
   "good-question": {
     "phrase": "audio/0268f60c386d0323d21b.mp3",
-    "example": "audio/cb054bc98b6e73a2b2f1.mp3"
+    "examples": [
+      "audio/cb054bc98b6e73a2b2f1.mp3",
+      "audio/64bc24228cbdac226517.mp3"
+    ]
   },
   "well-opener": {
     "phrase": "audio/ab8a98561307f8aabfd8.mp3",
-    "example": "audio/7d78335e4ccea34845c7.mp3"
+    "examples": [
+      "audio/6487752c7d0623570ac6.mp3",
+      "audio/0930e1ffc2e269acb1ae.mp3"
+    ]
   },
   "do-you-mean": {
     "phrase": "audio/b767455106dd7a240daa.mp3",
-    "example": "audio/dcc63388889ec80d3469.mp3"
+    "examples": [
+      "audio/dcc63388889ec80d3469.mp3",
+      "audio/79cd996d94e13bf41c65.mp3"
+    ]
   },
   "just-to-make-sure": {
     "phrase": "audio/31a50c50c9f3d784ac4c.mp3",
-    "example": "audio/845ae90053b450289a81.mp3"
+    "examples": [
+      "audio/845ae90053b450289a81.mp3",
+      "audio/1c72b0e35d8b6e751aa8.mp3"
+    ]
   }
 };
