@@ -821,5 +821,47 @@
       "pattern": "haven't + 過去分詞 + yet",
       "explanation": "現在完成式用 have 或 has 加過去分詞。write 的過去分詞是 written。goals for next year 指明是明年的目標，yet 放在句末表達到現在還沒完成。"
     }
+  ],
+  "20261210": [
+    {
+      "pattern": "don't get much time to + 原形動詞",
+      "explanation": "談工作排得很滿、沒多少時間做某事，可以說 don't get much time to do it。time 在這裡表示可用的時間，用 much 修飾。"
+    },
+    {
+      "pattern": "want to know + why + 主詞 + 動詞",
+      "explanation": "why the schedule uses different colors 是間接問句，保留主詞在動詞前。班表上有好幾種顏色，所以用複數 colors。"
+    },
+    {
+      "pattern": "go straight to + 地點",
+      "explanation": "straight 可當副詞，go straight to 表示直接前往某個地方。說下班後用 after work，可放在句尾。"
+    },
+    {
+      "pattern": "How do I say that + 完整句子？",
+      "explanation": "想問一個意思該怎麼用英文說，可用 How do I say that…?。be attached to the wall 說明家具固定在牆上。"
+    },
+    {
+      "pattern": "It's hard to + 原形動詞 + because + 原因",
+      "explanation": "stay focused 是保持專注，distractions 指讓人分心的事。先說困難在哪裡，再用 because 補上原因。"
+    },
+    {
+      "pattern": "What did + 主詞 + 原形動詞？",
+      "explanation": "did 已經表示過去，所以主要動詞用原形 buy。回答時可以說 I bought a perfume bottle。"
+    },
+    {
+      "pattern": "If + 主詞 + 現在式, 主詞 + can + 原形動詞",
+      "explanation": "以 you 當主詞時用 have。以 your room 當主詞則用 has。fit a desk in there 表示那個地方放得下一張桌子。"
+    },
+    {
+      "pattern": "don't know + how much + 主詞 + 動詞",
+      "explanation": "直接問價錢用 How much does it cost?。放進 I don't know 之後改成間接問句 how much it costs，主詞 it 在動詞前。"
+    },
+    {
+      "pattern": "If + 主詞 + 現在式, 主詞 + can + 原形動詞",
+      "explanation": "談常發生的情況用 if I sit。for too long 說明持續時間，get tense 表示變得緊繃。泛指多處肌肉時用 muscles。"
+    },
+    {
+      "pattern": "主詞 + 動作 + automatically + if + 條件",
+      "explanation": "automatically 是副詞，放在 turn off 後面說明燈是自動關掉的。for a while 表示一段時間。"
+    }
   ]
 }

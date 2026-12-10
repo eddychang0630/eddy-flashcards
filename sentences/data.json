@@ -4002,6 +4002,206 @@
       "audio_answer": "audio/5c41f981d783cba6b578.mp3"
     },
     {
+      "id": "class-20261210-01",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "哇，你沒多少時間可以休息。",
+      "question_en": "",
+      "answer_en": "Wow, you don't get much time to rest.",
+      "answer_zh": "哇，你沒多少時間可以休息。",
+      "original": "Wow, you don't have the rest time.",
+      "timecode": "01:48–01:51",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "談工作排得很滿、沒多少時間做某事，可以說 don't get much time to do it。time 在這裡表示可用的時間，用 much 修飾。",
+        "pattern": "don't get much time to + 原形動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/a14fc457cea128f6ec20.mp3"
+    },
+    {
+      "id": "class-20261210-02",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "我只是想知道為什麼班表用了不同顏色。",
+      "question_en": "",
+      "answer_en": "I just want to know why the schedule uses different colors.",
+      "answer_zh": "我只是想知道為什麼班表用了不同顏色。",
+      "original": "I just want to know why we have different color.",
+      "timecode": "04:02–04:06",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "why the schedule uses different colors 是間接問句，保留主詞在動詞前。班表上有好幾種顏色，所以用複數 colors。",
+        "pattern": "want to know + why + 主詞 + 動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/9e78f75f136b3a5c13ab.mp3"
+    },
+    {
+      "id": "class-20261210-03",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "我下班後直接去健身房。",
+      "question_en": "",
+      "answer_en": "I went straight to the gym after work.",
+      "answer_zh": "我下班後直接去健身房。",
+      "original": "After work, I straightly went to the gym.",
+      "timecode": "06:15–06:20",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "straight 可當副詞，go straight to 表示直接前往某個地方。說下班後用 after work，可放在句尾。",
+        "pattern": "go straight to + 地點"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/e1e1eaf95c91c5879451.mp3"
+    },
+    {
+      "id": "class-20261210-04",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "我要怎麼說「我的書桌固定在牆上」？",
+      "question_en": "",
+      "answer_en": "How do I say that my desk is attached to the wall?",
+      "answer_zh": "我要怎麼說「我的書桌固定在牆上」？",
+      "original": "How to say the table just stick on the wall?",
+      "timecode": "16:14–16:18",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "想問一個意思該怎麼用英文說，可用 How do I say that…?。be attached to the wall 說明家具固定在牆上。",
+        "pattern": "How do I say that + 完整句子？"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/1ed51f2be152a41b927c.mp3"
+    },
+    {
+      "id": "class-20261210-05",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "干擾太多，所以真的很難保持專注。",
+      "question_en": "",
+      "answer_en": "It's really hard to stay focused because there are so many distractions.",
+      "answer_zh": "干擾太多，所以真的很難保持專注。",
+      "original": "It's really really hard because a lot of things can separate your concentration.",
+      "timecode": "21:08–21:14",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "stay focused 是保持專注，distractions 指讓人分心的事。先說困難在哪裡，再用 because 補上原因。",
+        "pattern": "It's hard to + 原形動詞 + because + 原因"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/bc0a1d8fc077730a9da0.mp3"
+    },
+    {
+      "id": "class-20261210-06",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "你買了什麼？",
+      "question_en": "",
+      "answer_en": "What did you buy?",
+      "answer_zh": "你買了什麼？",
+      "original": "What did you bought?",
+      "timecode": "26:20–26:21",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "did 已經表示過去，所以主要動詞用原形 buy。回答時可以說 I bought a perfume bottle。",
+        "pattern": "What did + 主詞 + 原形動詞？"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/8547890593d99c2f2685.mp3"
+    },
+    {
+      "id": "class-20261210-07",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "如果你房間還有一點空間，就可以放得下一張升降桌。",
+      "question_en": "",
+      "answer_en": "If you still have some space in your room, you can fit a sit-stand desk in there.",
+      "answer_zh": "如果你房間還有一點空間，就可以放得下一張升降桌。",
+      "original": "If your room still have some space, you can do that.",
+      "timecode": "37:00–37:05",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "以 you 當主詞時用 have。以 your room 當主詞則用 has。fit a desk in there 表示那個地方放得下一張桌子。",
+        "pattern": "If + 主詞 + 現在式, 主詞 + can + 原形動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/2d052d0676c746cc2ca3.mp3"
+    },
+    {
+      "id": "class-20261210-08",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "我不知道它要花多少錢。",
+      "question_en": "",
+      "answer_en": "I don't know how much it costs.",
+      "answer_zh": "我不知道它要花多少錢。",
+      "original": "I don't know how much does it cost.",
+      "timecode": "37:36–37:38",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "直接問價錢用 How much does it cost?。放進 I don't know 之後改成間接問句 how much it costs，主詞 it 在動詞前。",
+        "pattern": "don't know + how much + 主詞 + 動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/a561e58e358959da1577.mp3"
+    },
+    {
+      "id": "class-20261210-09",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "如果我坐太久，肌肉可能會變得緊繃，對吧？",
+      "question_en": "",
+      "answer_en": "If I sit for too long, my muscles can get tense, right?",
+      "answer_zh": "如果我坐太久，肌肉可能會變得緊繃，對吧？",
+      "original": "If I sitting too long, sitting too long, maybe my muscle get get tense, right?",
+      "timecode": "45:57–46:07",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "談常發生的情況用 if I sit。for too long 說明持續時間，get tense 表示變得緊繃。泛指多處肌肉時用 muscles。",
+        "pattern": "If + 主詞 + 現在式, 主詞 + can + 原形動詞"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/7634811f37eceec68e3e.mp3"
+    },
+    {
+      "id": "class-20261210-10",
+      "type": "class",
+      "date": "2026-12-10",
+      "category": "升降桌、在家工作與專注力",
+      "prompt_zh": "如果有一段時間沒人走動，辦公室的燈就會自動關掉。",
+      "question_en": "",
+      "answer_en": "The office lights turn off automatically if nobody moves for a while.",
+      "answer_zh": "如果有一段時間沒人走動，辦公室的燈就會自動關掉。",
+      "original": "The office light is automatically and then if you have a long time you don't move and then the light will turn off.",
+      "timecode": "48:32–48:44",
+      "source": "20261210/english_class_notes.md",
+      "grammar": {
+        "title": "句型重點",
+        "explanation": "automatically 是副詞，放在 turn off 後面說明燈是自動關掉的。for a while 表示一段時間。",
+        "pattern": "主詞 + 動作 + automatically + if + 條件"
+      },
+      "audio_question": "",
+      "audio_answer": "audio/5ac5f7710cabdef16e5e.mp3"
+    },
+    {
       "id": "scenario-class-clarify",
       "type": "scenario",
       "date": "",
@@ -4382,6 +4582,6 @@
       "audio_answer": "audio/28e1b584397f97d9fef4.mp3"
     }
   ],
-  "revision": "9b73d2479b4f",
-  "updated_at": "2026-12-07T14:16:22+00:00"
+  "revision": "3404bbbb8d25",
+  "updated_at": "2026-12-10T15:15:48+00:00"
 }
