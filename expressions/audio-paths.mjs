@@ -196,6 +196,13 @@ export const audioPaths = {
       "audio/e26ba10cfc464b3c2f60.mp3"
     ]
   },
+  "what-im-trying-to-say": {
+    "phrase": "audio/5134f0eb2f27f63e6597.mp3",
+    "examples": [
+      "audio/f0ba951328ed87ec8411.mp3",
+      "audio/db073efdad5c79be96ab.mp3"
+    ]
+  },
   "in-other-words": {
     "phrase": "audio/5c723626076d9dc0b5e9.mp3",
     "examples": [

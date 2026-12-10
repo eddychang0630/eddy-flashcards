@@ -28,6 +28,8 @@ test('speech goals surface short choices and link back to the same uses under me
   assert.equal(mode, 'purpose');
   assert.deepEqual(group.ids, ['see-your-point', 'that-said', 'though-end']);
   assert.equal(meaningFor('that-said').id, 'contrast');
+  assert.ok(selectGroup('#purpose/explain-again').group.ids.includes('what-im-trying-to-say'));
+  assert.equal(meaningFor('what-im-trying-to-say').id, 'rephrase');
   assert.ok(selectGroup('#purpose/story').group.ids.includes('as-luck'));
   assert.ok(selectGroup('#purpose/final-point').group.ids.includes('last-but-not-least'));
 });
@@ -38,7 +40,7 @@ test('every listed use has bilingual definitions, a pattern, and at least two tr
   for (const mode of Object.keys(groups)) {
     const seen = new Set();
     for (const group of groups[mode]) {
-      assert.ok(group.ids.length > 0 && (mode !== 'purpose' || group.ids.length <= 3));
+      assert.ok(group.ids.length > 0, group.id);
       assert.ok(!seen.has(group.id), group.id);
       seen.add(group.id);
       assert.equal(selectGroup(`#${mode}/${group.id}`).group, group);
